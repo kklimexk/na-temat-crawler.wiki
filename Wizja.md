@@ -1,5 +1,5 @@
 # Opis problemu
-Wymagane jest stworzenie narzędzia do crawlingu serwisu natemat.pl wraz z zapisem do bazy danych(Postgres). Ponadto stworzenie GUI do wyświetlania statystyk dotyczących crawlingu.
+Wymagane jest stworzenie narzędzia do crawlingu serwisu natemat.pl wraz z zapisem do bazy danych(Postgres). Ponadto wymagane jest stworzenie GUI do wyświetlania statystyk dotyczących crawlingu.
 
 # Opis produktu
 Celem projektu jest dostarczenie produktu końcowego, który będzie się składał z trzech komponentów:
