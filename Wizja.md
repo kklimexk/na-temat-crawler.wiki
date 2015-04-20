@@ -1,3 +1,6 @@
+# Wstęp
+Celem dokumentu jest scharakteryzowanie oraz określenie wymagań stawianych systemowi oraz określenie najważniejszych założeń realizacji tych wymagań. Dokument zawiera również rozdział, w której zostanie oszacowane ryzyko z którym wiąże się implementacja poszczególnych wymagań.
+
 # Opis problemu
 Wymagane jest stworzenie narzędzia do crawlingu serwisu natemat.pl wraz z zapisem do bazy danych(Postgres). Ponadto wymagane jest stworzenie GUI do wyświetlania statystyk dotyczących crawlingu.
 
@@ -18,3 +21,6 @@ Celem projektu jest dostarczenie produktu końcowego, który będzie się skład
  * JSoup
  * Spring(?)
  * Swing(?)
+
+# Wstępna analiza ryzyka
+//TODO
